@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.0.4] - 2026-12-03
+
+### Changed
+
+- Base image updated to `bfren/nginx` [9.0.5](https://github.com/bfren/docker-nginx/blob/v9.0.5/CHANGELOG.md),
+  and nginx to 1.30.8 (build `1.30.8-r1`).
+
 ## [8.0.3] - 2026-11-25
 
 ### Added
@@ -49,6 +56,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[8.0.4]: https://github.com/bfren/docker-nginx-webdav/compare/v8.0.3...v8.0.4
 [8.0.3]: https://github.com/bfren/docker-nginx-webdav/compare/v8.0.2...v8.0.3
 [8.0.2]: https://github.com/bfren/docker-nginx-webdav/compare/v8.0.1...v8.0.2
 [8.0.1]: https://github.com/bfren/docker-nginx-webdav/compare/v8.0.0...v8.0.1
