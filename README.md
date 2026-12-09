@@ -53,14 +53,14 @@ Open `http://localhost:8080` in a browser, or connect a WebDAV client to the sam
 
 ## Tags
 
-Images are published to Docker Hub (`bfren/nginx-webdav`) and Quay.io (`quay.io/bfren/nginx-webdav`) for `linux/amd64`, `linux/arm/v7` and `linux/arm64`. There is one build, on nginx 1.30 and Alpine 3.24.
+Images are published to Docker Hub (`bfren/nginx-webdav`) and Quay.io (`quay.io/bfren/nginx-webdav`) for `linux/amd64`, `linux/arm/v7` and `linux/arm64`. There is one build, on nginx 1.30 and Alpine 3.25.
 
 | Tag       | Example | Use when                                   |
 | --------- | ------- | ------------------------------------------ |
 | `latest`  |         | You always want the newest image           |
 | `MAJOR`   | `8`     | You want updates, but not breaking changes |
 | `MINOR`   | `8.0`   | You want fixes only - **recommended**      |
-| `VERSION` | `8.0.4` | You want to pin this image exactly         |
+| `VERSION` | `8.0.5` | You want to pin this image exactly         |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
