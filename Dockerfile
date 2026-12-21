@@ -1,4 +1,4 @@
-FROM quay.io/bfren/nginx:nginx1.30-alpine3.25-9.1.2
+FROM quay.io/bfren/nginx:nginx1.30-alpine3.25-9.1.3
 
 LABEL org.opencontainers.image.source="https://github.com/bfren/docker-nginx-webdav"
 
